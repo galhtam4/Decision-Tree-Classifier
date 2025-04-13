@@ -1,0 +1,9 @@
+digraph Tree {
+node [shape=box, style="filled, rounded", color="black", fontname="helvetica"] ;
+edge [fontname="helvetica"] ;
+0 [label=<curah_hujan_norm &le; 0.439<br/>gini = 0.275<br/>samples = 595<br/>value = [497, 98]<br/>class = Tidak Banjir>, fillcolor="#ea9a60"] ;
+1 [label=<gini = 0.0<br/>samples = 497<br/>value = [497, 0]<br/>class = Tidak Banjir>, fillcolor="#e58139"] ;
+0 -> 1 [labeldistance=2.5, labelangle=45, headlabel="True"] ;
+2 [label=<gini = 0.0<br/>samples = 98<br/>value = [0, 98]<br/>class = Banjir>, fillcolor="#399de5"] ;
+0 -> 2 [labeldistance=2.5, labelangle=-45, headlabel="False"] ;
+}
